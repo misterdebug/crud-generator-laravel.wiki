@@ -8,5 +8,6 @@ Welcome to the wiki
 
 [Add a commentable structure to any model in a few seconds](https://github.com/misterdebug/crud-generator-laravel/wiki/Add-a-commentable-structure-to-any-model)
 
-Don't need a CRUD but a REST API ?
 [Make a complete REST API instead of CRUD](https://github.com/misterdebug/crud-generator-laravel/wiki/Make-a-complete-REST-API-instead-of-CRUD)
+
+[Create a Service file](https://github.com/misterdebug/crud-generator-laravel/wiki/Create-a-new-Service-file)
