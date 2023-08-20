@@ -1,8 +1,8 @@
 ### Add a commentable structure to any model
 
-With the command `make:commentable`, you can add a commentable to any model.
+With the command `make:commentable`, you can add a commentable feature to any model.
 
-Example in real life, you want to add comments on a `Post` model
+For example in a real life scenario, you want to add comments to a `Post` model
 
 #### Commentable generator command :
 
@@ -45,7 +45,7 @@ A migration file is created in your **database/migrations** directory. If necess
 
 ### Routes
 
-To create your routes for this new controller, you can do this :
+To create routes for this new controller, you can do the following:
 
 ```
 Route::post('comments/store/{post}', [CommentsController::class, 'store'])->name('comments.store');
@@ -54,12 +54,14 @@ Route::delete('comments/{id}', [CommentsController::class, 'destroy'])->name('co
 
 ## Remove
 
-You can delete all files (except migrations) created by the `make:commentable` command at any time (you don't need to remove all files by hand)
+You can delete all files (except migrations) created by the make:commentable command at any time. You don't need to remove all files manually.
+
+To delete files, you can use the following command:
 
 ``` php artisan rm:commentable nameCommentable --force ```
 
 ``` php artisan rm:commentable comment --force ``` (in our example)
 
---force (optional) can delete all files without confirmation
+The `--force` flag (optional) can be used to delete all files without confirmation.
 
 
