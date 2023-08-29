@@ -48,7 +48,7 @@ A migration file is created in your **database/migrations** directory. If necess
 To create routes for this new controller, you can do the following:
 
 ```
-Route::post('comments/store/{post}', [CommentsController::class, 'store'])->name('comments.store');
+Route::post('posts/{post}/comments', [CommentsController::class, 'store'])->name('comments.store');
 Route::delete('comments/{id}', [CommentsController::class, 'destroy'])->name('comments.destroy');
 ```
 
